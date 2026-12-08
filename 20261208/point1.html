@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教會不是完美之人的聚集</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: #f5f1e9;
+    color: #333;
+}
+
+.hero {
+    min-height: 310px;
+    padding: 65px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(20,25,25,.65), rgba(20,25,25,.65)),
+        url("images/church-bg.jpg") center/cover no-repeat;
+}
+
+.hero h1 {
+    font-size: clamp(27px, 5vw, 42px);
+    line-height: 1.5;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #f4dfb5;
+    margin-top: 18px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 35px 22px 55px;
+}
+
+.intro {
+    font-size: 21px;
+    line-height: 1.9;
+    text-align: center;
+    font-weight: 600;
+    color: #59472f;
+    padding: 10px 10px 25px;
+}
+
+.section-title {
+    font-size: 23px;
+    color: #795a32;
+    margin: 25px 0 15px;
+}
+
+.people {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin: 20px 0 30px;
+}
+
+.person {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    border-left: 4px solid #c49a5a;
+    line-height: 1.8;
+    box-shadow: 0 3px 12px rgba(0,0,0,.05);
+}
+
+.person strong {
+    display: block;
+    color: #75542d;
+    margin-bottom: 5px;
+}
+
+.reaction {
+    background: #eee7dc;
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin: 25px 0;
+}
+
+.reaction p {
+    font-size: 19px;
+    line-height: 1.8;
+    margin: 9px 0;
+    color: #655344;
+}
+
+.illustration {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.illustration img {
+    width: 100%;
+    max-width: 680px;
+    border-radius: 15px;
+}
+
+.illustration figcaption {
+    font-size: 14px;
+    color: #887b6a;
+    margin-top: 10px;
+}
+
+.reflection {
+    background: #fff;
+    border-radius: 14px;
+    padding: 24px;
+    margin: 25px 0;
+    border-top: 5px solid #b58b51;
+}
+
+.reflection h2 {
+    color: #76552e;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.reflection p {
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+.conclusion {
+    background: #66513b;
+    color: white;
+    text-align: center;
+    padding: 30px 22px;
+    border-radius: 15px;
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1.8;
+    margin-top: 35px;
+}
+
+.conclusion small {
+    display: block;
+    color: #f0d8ad;
+    font-size: 15px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+@media(max-width:600px) {
+    .people {
+        grid-template-columns: 1fr;
+    }
+
+    .intro {
+        font-size: 19px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+    <div>
+        <h1>教會不是完美之人的聚集</h1>
+        <p>而是蒙恩之人，一起學習跟隨耶穌</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <div class="intro">
+        我們進入教會，不是為了尋找一群讓自己感到舒服的人，
+        而是為了與一群同樣需要上帝恩典的人，
+        一起學習跟隨耶穌。
+    </div>
+
+    <h2 class="section-title">在教會裡，我們可能遇到這樣的人……</h2>
+
+    <div class="people">
+        <div class="person">
+            <strong>🗣️ 說話尖酸刻薄</strong>
+            常常批評別人，說話讓人感到受傷。
+        </div>
+
+        <div class="person">
+            <strong>🏆 喜歡爭功</strong>
+            做事總是以自己為中心，不願意讓別人出風頭。
+        </div>
+
+        <div class="person">
+            <strong>📖 自以為屬靈</strong>
+            常常引用聖經的話指責別人，卻不反省自己。
+        </div>
+
+        <div class="person">
+            <strong>🙅 不願意配搭</strong>
+            凡事都要照自己的意思，不容易與人合作。
+        </div>
+    </div>
+
+    <h2 class="section-title">我們心裡可能會這樣想……</h2>
+
+    <div class="reaction">
+        <p>「這種人怎麼會在教會裡？」</p>
+        <p>「他不是基督徒嗎？怎麼會這樣？」</p>
+        <p>「我以後還是少跟他接觸好了。」</p>
+    </div>
+
+    <figure class="illustration">
+        <img src="images/grace-together.jpg"
+             alt="教會中的彼此接納與扶持">
+        <figcaption>我們都不完美，卻都需要上帝的恩典。</figcaption>
+    </figure>
+
+    <section class="reflection">
+        <h2>換一個角度想想</h2>
+
+        <p>
+            耶穌提醒我們：
+            教會不是義人的俱樂部，
+            而是罪人蒙恩、學習悔改的地方。
+        </p>
+
+        <p>
+            不要只問：「為什麼這個人這麼難相處？」
+        </p>
+
+        <p>
+            也可以問問自己：
+            <strong>「當我看見別人的缺點時，
+            我是否也願意讓上帝光照自己的生命？」</strong>
+        </p>
+    </section>
+
+    <div class="conclusion">
+        上帝讓我們看見別人的缺點，
+        有時也是讓我們有機會看見自己的缺點。
+        <small>在恩典中彼此接納，在愛中一起成長。</small>
+    </div>
+
+</main>
+
+</body>
+</html>
