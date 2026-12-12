@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>禱告詞｜求主醫治受傷的心</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #faf7f2;
+      --soft-gold: #c9a86c;
+      --warm-brown: #5c4a32;
+      --deep-ink: #2c2416;
+      --soft-white: #fffcf7;
+      --gentle-shadow: rgba(44, 36, 22, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Serif TC', 'Songti TC', serif;
+      background: var(--cream);
+      color: var(--deep-ink);
+      line-height: 1.9;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 40px 20px 60px;
+      background-image: 
+        radial-gradient(ellipse at 20% 0%, rgba(201, 168, 108, 0.12) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 100%, rgba(201, 168, 108, 0.08) 0%, transparent 45%);
+    }
+
+    .page {
+      max-width: 680px;
+      width: 100%;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .cross {
+      font-size: 28px;
+      color: var(--soft-gold);
+      margin-bottom: 12px;
+      opacity: 0.9;
+    }
+
+    .title {
+      font-family: 'Playfair Display', 'Noto Serif TC', serif;
+      font-size: 1.15rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      color: var(--soft-gold);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: var(--warm-brown);
+      opacity: 0.85;
+    }
+
+    .card {
+      background: var(--soft-white);
+      border-radius: 16px;
+      box-shadow: 
+        0 4px 24px var(--gentle-shadow),
+        0 1px 3px rgba(44, 36, 22, 0.04);
+      padding: 48px 44px 52px;
+      position: relative;
+      border: 1px solid rgba(201, 168, 108, 0.18);
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--soft-gold), transparent);
+      border-radius: 2px;
+    }
+
+    .prayer {
+      font-size: 1.08rem;
+      color: var(--deep-ink);
+    }
+
+    .prayer p {
+      margin-bottom: 1.35em;
+      text-align: justify;
+      text-justify: inter-ideograph;
+    }
+
+    .prayer p:last-child {
+      margin-bottom: 0;
+    }
+
+    .prayer .opening {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--warm-brown);
+      text-align: center;
+      margin-bottom: 1.6em;
+      letter-spacing: 0.04em;
+    }
+
+    .prayer .quote {
+      background: linear-gradient(135deg, rgba(201, 168, 108, 0.09), rgba(201, 168, 108, 0.04));
+      border-left: 3px solid var(--soft-gold);
+      padding: 16px 20px;
+      margin: 1.6em 0;
+      border-radius: 0 10px 10px 0;
+      font-style: italic;
+      color: var(--warm-brown);
+      font-size: 1.02rem;
+    }
+
+    .prayer .closing {
+      text-align: center;
+      margin-top: 2em;
+      font-weight: 500;
+      color: var(--warm-brown);
+      letter-spacing: 0.03em;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.85rem;
+      color: var(--warm-brown);
+      opacity: 0.7;
+    }
+
+    .footer .amen {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.1rem;
+      color: var(--soft-gold);
+      margin-bottom: 6px;
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      body {
+        padding: 24px 14px 40px;
+      }
+
+      .card {
+        padding: 36px 24px 40px;
+        border-radius: 12px;
+      }
+
+      .prayer {
+        font-size: 1.02rem;
+      }
+
+      .prayer .opening {
+        font-size: 1.15rem;
+      }
+    }
+
+    /* Soft decorative elements */
+    .ornament {
+      text-align: center;
+      color: var(--soft-gold);
+      font-size: 18px;
+      letter-spacing: 8px;
+      margin: 28px 0 8px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="cross">✝</div>
+      <div class="title">A Prayer for Healing</div>
+      <div class="subtitle">求主醫治受傷的心 · 放下苦毒 · 得享平安</div>
+    </header>
+
+    <article class="card">
+      <div class="prayer">
+        <p class="opening">親愛的天父：</p>
+
+        <p>主啊，祢知道我的心，也知道我所受的委屈與傷害。</p>
+
+        <p>有些話讓我生氣，有些事讓我不甘心，有些傷害更讓我久久無法釋懷。我不明白，為什麼傷害別人的人，可以如此理所當然，而受傷的人卻要獨自承受這些痛苦。</p>
+
+        <p>主啊，我承認自己心中有憤怒、有埋怨，也有想要反擊的念頭。求祢憐憫我，安慰我受傷的心，不讓苦毒與仇恨繼續折磨我的生命。</p>
+
+        <p>主啊，祢教導我們：</p>
+
+        <div class="quote">
+          「咒詛你們的，要為他祝福！凌辱你們的，要為他禱告！」
+        </div>
+
+        <p>這並不容易，但我願意學習順服祢的教導。</p>
+
+        <p>我也求祢賜福給那位傷害我的人，求祢光照他的內心，使他能看見自己的過錯，得到改過自新的領悟與啟示。求祢賜給他悔改的勇氣，也為他預備重新開始的機會，使他學會尊重別人、體諒別人，不再用言語或行為傷害他人。</p>
+
+        <p>求祢讓他經歷祢的恩典，生命有所改變，成為一個能帶給別人祝福的人。</p>
+
+        <p>主啊，也求祢幫助我，放下無法改變的事，找回內心的平安。求祢賜我智慧與勇氣，在面對不公平與傷害時，仍然能堅守真理、保有尊嚴，也懂得設立適當的界線。</p>
+
+        <p>願祢的公義彰顯，願祢的慈愛臨到每一個人。</p>
+
+        <p class="closing">奉主耶穌基督的聖名禱告，阿們。</p>
+      </div>
+    </article>
+
+    <div class="ornament">· · ·</div>
+    <footer class="footer">
+      <div class="amen">Amen</div>
+      <div>願主的平安與你同在</div>
+    </footer>
+  </div>
+</body>
+</html>
